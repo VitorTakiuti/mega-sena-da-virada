@@ -1,0 +1,386 @@
+{
+  "dados": {
+    "sorteios": 880,
+    "de": 2220,
+    "ate": 3099,
+    "preco_5_reais_desde": 2588,
+    "preco_6_reais_desde": 2887
+  },
+  "protocolo": {
+    "aquecimento": 300,
+    "validacao": 300,
+    "teste": 280,
+    "retreino_a_cada": 50
+  },
+  "testes_acaso": [
+    {
+      "teste": "frequencia_qui2",
+      "observado": 76.77946127946127,
+      "esperado": 58.927749831649834,
+      "p": 0.0595880823835233,
+      "p_corrigido": 0.595880823835233
+    },
+    {
+      "teste": "dezena_mais_sorteada",
+      "observado": 110.0,
+      "esperado": 109.3614,
+      "p": 0.4385122975404919,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "dezena_menos_sorteada",
+      "observado": 66.0,
+      "esperado": 67.8114,
+      "p": 0.32273545290941813,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "dupla_mais_repetida",
+      "observado": 17.0,
+      "esperado": 18.2416,
+      "p": 0.9466106778644271,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "repeticao_do_anterior",
+      "observado": 0.5722411831626849,
+      "esperado": 0.5994434584755404,
+      "p": 0.26394721055788845,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "autocorrelacao_da_soma",
+      "observado": -0.0073201135047695955,
+      "esperado": -0.0012776031052307726,
+      "p": 0.8698260347930414,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "media_da_soma",
+      "observado": 183.49886363636364,
+      "esperado": 183.00222977272728,
+      "p": 0.7226554689062188,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "media_de_pares",
+      "observado": 2.9920454545454547,
+      "esperado": 3.0000693181818185,
+      "p": 0.8614277144571085,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "consecutivos_por_sorteio",
+      "observado": 0.4875,
+      "esperado": 0.5005397727272728,
+      "p": 0.5610877824435113,
+      "p_corrigido": 1.0
+    },
+    {
+      "teste": "estabilidade_metade1_x_metade2",
+      "observado": 0.15058479022442817,
+      "esperado": -0.0007753073045522115,
+      "p": 0.2611477704459108,
+      "p_corrigido": 1.0
+    }
+  ],
+  "historico_1_2219": {
+    "concursos_antigos": 2219,
+    "spearman": 0.24940145299646269,
+    "p": 0.05464302870309093,
+    "top10_dos_7_anos": [
+      10,
+      38,
+      37,
+      46,
+      9,
+      14,
+      27,
+      30,
+      35,
+      11
+    ],
+    "top10_frequencia_7_anos": 0.11659090909090909,
+    "top10_frequencia_antes": 0.10148715637674628
+  },
+  "modelos": [
+    {
+      "modelo": "mais_sorteadas",
+      "validacao": 0.5933333333333334,
+      "p_validacao": 0.5652322690910025,
+      "teste": 0.5714285714285714,
+      "p_teste": 0.7517647749727574,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "quentes_30",
+      "validacao": 0.6233333333333333,
+      "p_validacao": 0.28268960429437723,
+      "teste": 0.6,
+      "p_teste": 0.5,
+      "melhor_no_teste": 2,
+      "quadras_ou_mais": 0,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "quentes_recente",
+      "validacao": 0.65,
+      "p_validacao": 0.10899988512601921,
+      "teste": 0.5928571428571429,
+      "p_teste": 0.5675002120929775,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "menos_sorteadas",
+      "validacao": 0.57,
+      "p_validacao": 0.7700825065698848,
+      "teste": 0.5892857142857143,
+      "p_teste": 0.6006462292181919,
+      "melhor_no_teste": 4,
+      "quadras_ou_mais": 1,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "atrasadas",
+      "validacao": 0.5466666666666666,
+      "p_validacao": 0.9055749816960232,
+      "teste": 0.5678571428571428,
+      "p_teste": 0.777882219165172,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "coocorrencia",
+      "validacao": 0.58,
+      "p_validacao": 0.6889038691946306,
+      "teste": 0.5928571428571429,
+      "p_teste": 0.5675002120929775,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "regressao_logistica",
+      "validacao": 0.6166666666666667,
+      "p_validacao": 0.3406750695770222,
+      "teste": 0.5285714285714286,
+      "p_teste": 0.9554471653774443,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "log_loss_teste": 0.3254602266297443,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "gradient_boosting",
+      "validacao": 0.5833333333333334,
+      "p_validacao": 0.6593249304229768,
+      "teste": 0.5928571428571429,
+      "p_teste": 0.5675002120929775,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "log_loss_teste": 0.3252056890207284,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "random_forest",
+      "validacao": 0.7033333333333334,
+      "p_validacao": 0.005450555171587688,
+      "teste": 0.5892857142857143,
+      "p_teste": 0.6006462292181919,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "log_loss_teste": 0.32518862104636864,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "rede_neural",
+      "validacao": 0.59,
+      "p_validacao": 0.5973031951243607,
+      "teste": 0.6035714285714285,
+      "p_teste": 0.46612802637524187,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "log_loss_teste": 0.34790406526938145,
+      "p_teste_corrigido": 1.0
+    },
+    {
+      "modelo": "conjunto_ml",
+      "validacao": 0.5833333333333334,
+      "p_validacao": 0.6593249304229768,
+      "teste": 0.6071428571428571,
+      "p_teste": 0.4324997879070225,
+      "melhor_no_teste": 3,
+      "quadras_ou_mais": 0,
+      "log_loss_teste": 0.32703469347412695,
+      "p_teste_corrigido": 1.0
+    }
+  ],
+  "log_loss_acaso": 0.3250829733914482,
+  "escolhido_na_validacao": "random_forest",
+  "margem_do_acaso_95": [
+    0.5176535635669621,
+    0.6823464364330378
+  ],
+  "controle_positivo": {
+    "descricao": "loteria simulada com 6 dezenas de peso 50% maior",
+    "media_no_teste": 0.7821428571428571,
+    "p": 7.2766695298705526e-06
+  },
+  "popularidade": {
+    "r2_fora_da_amostra": 0.7378913791203088,
+    "correlacao_fora_da_amostra": 0.8600519982600613,
+    "concursos_teste": 279,
+    "quintis_fora_da_amostra": [
+      0.69,
+      0.83,
+      0.96,
+      1.09,
+      1.44
+    ],
+    "correlacao_nas_7_viradas": 0.8405881745001271,
+    "viradas_observado_x_previsto": [
+      [
+        2019,
+        0.786,
+        0.69
+      ],
+      [
+        2020,
+        0.94,
+        0.875
+      ],
+      [
+        2021,
+        0.997,
+        1.182
+      ],
+      [
+        2022,
+        0.986,
+        1.125
+      ],
+      [
+        2023,
+        0.79,
+        0.874
+      ],
+      [
+        2024,
+        0.893,
+        0.93
+      ],
+      [
+        2025,
+        1.413,
+        1.296
+      ]
+    ],
+    "sena_poisson": {
+      "intercepto": -0.18955972996136908,
+      "expoente": 0.4766078855957046,
+      "erro_padrao": 0.5700271666511747
+    },
+    "indice_medio_regular": 0.9938197663196491,
+    "menos_marcadas": [
+      50,
+      40,
+      41,
+      30,
+      31,
+      51,
+      52,
+      39,
+      46,
+      20,
+      38,
+      36,
+      55,
+      49,
+      32
+    ],
+    "mais_marcadas": [
+      13,
+      5,
+      7,
+      3,
+      17,
+      10,
+      9,
+      4,
+      12,
+      2,
+      8,
+      23,
+      33,
+      11,
+      19
+    ],
+    "efeito_por_dezena": {
+      "1": 0.0019,
+      "2": 0.1307,
+      "3": 0.1885,
+      "4": 0.1413,
+      "5": 0.2163,
+      "6": 0.082,
+      "7": 0.2125,
+      "8": 0.1263,
+      "9": 0.144,
+      "10": 0.1758,
+      "11": 0.1052,
+      "12": 0.1369,
+      "13": 0.2228,
+      "14": 0.0508,
+      "15": -0.002,
+      "16": -0.013,
+      "17": 0.1765,
+      "18": 0.0338,
+      "19": 0.1024,
+      "20": -0.0981,
+      "21": -0.0351,
+      "22": 0.0652,
+      "23": 0.1257,
+      "24": 0.0484,
+      "25": 0.0445,
+      "26": -0.0507,
+      "27": 0.0764,
+      "28": -0.0208,
+      "29": -0.0438,
+      "30": -0.1578,
+      "31": -0.1303,
+      "32": -0.0656,
+      "33": 0.1197,
+      "34": -0.0652,
+      "35": -0.0473,
+      "36": -0.0711,
+      "37": -0.0295,
+      "38": -0.0921,
+      "39": -0.1139,
+      "40": -0.1922,
+      "41": -0.1773,
+      "42": -0.0316,
+      "43": -0.0593,
+      "44": -0.0312,
+      "45": -0.0424,
+      "46": -0.1075,
+      "47": -0.0573,
+      "48": -0.0592,
+      "49": -0.0677,
+      "50": -0.2083,
+      "51": -0.1194,
+      "52": -0.1179,
+      "53": -0.0552,
+      "54": -0.0584,
+      "55": -0.0703,
+      "56": -0.0309,
+      "57": -0.0354,
+      "58": -0.0585,
+      "59": -0.0476,
+      "60": -0.0637
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "palpites_gerado_em": "2026-12-28T19:02:18-03:00",
+  "dados_gerado_em": "2026-12-28T18:52:52-03:00",
+  "fontes": [
+    "Loterias Caixa (official API)",
+    "Second source: dadosdamega (community API)"
+  ],
+  "observacoes": [
+    "880 draws, from 2220 (Dec 31, 2019) to 3099 (Dec 15, 2026), with no gaps and no corrected values.",
+    "The draw before 2220 was on Dec 21, 2019. Regular draws stopped after 3099; the next one is 3100, the New Year's draw (Mega da Virada), on Jan 1, 2027.",
+    "The 2025 New Year's draw (draw 2955) was held on Jan 1, 2026.",
+    "Draw 3010 (May 24, 2026) is the Mega-Sena 30th anniversary special and does not count as a New Year's draw.",
+    "When nobody matches all six numbers, the prize per winner appears as 0.00, as Caixa publishes it.",
+    "All the complete datasets ultimately come from Caixa; news reports from the time were checked only as a sample."
+  ],
+  "resumo": "We found no pattern that makes it possible to predict the numbers: no model reliably beat chance. What the data does show is which numbers bettors mark most. That is why the main pick is an unpopular combination, which does not improve the odds of winning but may reduce how many people share the prize.",
+  "metodologia": "We analyzed 880 draws (2220 to 3099) and compared 11 strategies, from hot numbers to neural networks. Each one saw only draws earlier than the one it was trying to predict. One part was used to choose the model and the final 280 draws to test it. The popularity of the numbers was estimated from the number of quadra (4-match) winners relative to bets sold.",
+  "validacao_descricao": "Average matches per 6-number bet over the final 280 draws, with the model chosen before this test, compared with the expected average of a random bet.",
+  "palpites": {
+    "menos-dividido-1": [
+      "Least shared (my choice)",
+      "A combination that, as a whole, bettors tend to mark less often. In the 279 test draws, results predicted to be least popular had 31% fewer quadra (4-match) winners than average. The odds of winning are the same; the possible advantage is sharing the prize with fewer people. For the jackpot, the data is not yet enough to confirm this effect."
+    ],
+    "menos-dividido-2": [
+      "Least shared 2",
+      "No numbers in common with the previous pick. A combination that, as a whole, bettors tend to mark less often. In the 279 test draws, results predicted to be least popular had 31% fewer quadra (4-match) winners than average. The odds of winning are the same; the possible advantage is sharing the prize with fewer people. For the jackpot, the data is not yet enough to confirm this effect."
+    ],
+    "modelo-ia": [
+      "The model's choice",
+      "The six numbers rated highest by the model that did best in the selection stage (random forest). On draws it had not seen, it matched no more than chance. Small changes in training swap some of the numbers."
+    ],
+    "mais-sorteadas": [
+      "Most drawn",
+      "The ones that came up most in the 880 draws, with the number of times: 10 (110), 14 (101), 30 (101), 37 (102), 38 (107), 46 (102). The expected count was 88. The tie between those with 101 was broken by an average that gives more weight to recent draws. Differences of this size happen by chance."
+    ],
+    "mais-atrasadas": [
+      "Longest overdue",
+      "The ones that have gone the most draws without coming up: 15 (39), 26 (52), 45 (28), 52 (28), 55 (24), 56 (41). Being overdue does not make a number more likely."
+    ],
+    "equilibrado": [
+      "Balanced",
+      "One number from each group of ten, three even and three odd, adding up to 191 (the average is 183). Among the combinations of this kind sampled for comparison, it has the highest model score."
+    ]
+  }
+}

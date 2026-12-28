@@ -1,0 +1,106 @@
+{
+  "teste": false,
+  "gerado_em": "2026-12-28T19:02:18-03:00",
+  "dados_ate_concurso": 3099,
+  "concurso_alvo": 3100,
+  "resumo": "Não encontramos padrão que permita prever as dezenas: nenhum modelo superou o acaso de forma confiável. O que os dados mostram é quais dezenas os apostadores marcam mais. Por isso o jogo principal é uma combinação pouco popular, que não aumenta a chance de ganhar, mas pode reduzir a divisão do prêmio.",
+  "metodologia": "Analisamos 880 concursos (2220 a 3099) e comparamos 11 estratégias, de dezenas quentes a redes neurais. Cada uma só viu sorteios anteriores ao que tentava prever. Uma parte serviu para escolher o modelo e os 280 concursos finais, para testá-lo. A popularidade das dezenas foi estimada pelo número de ganhadores da quadra em relação às apostas vendidas.",
+  "validacao": {
+    "descricao": "Média de acertos por jogo de 6 dezenas nos 280 concursos finais, com o modelo escolhido antes desse teste, comparada à média esperada de um jogo aleatório.",
+    "media_acertos_modelo": 0.589,
+    "media_acertos_acaso": 0.6,
+    "melhor_que_acaso": false
+  },
+  "palpites": [
+    {
+      "id": "menos-dividido-1",
+      "titulo": "Menos dividido (minha escolha)",
+      "estrategia": "popularidade",
+      "dezenas": [
+        1,
+        30,
+        31,
+        39,
+        50,
+        55
+      ],
+      "justificativa": "Combinação que, no conjunto, os apostadores tendem a marcar pouco. Nos 279 concursos de teste, os resultados previstos como menos populares tiveram 31% menos ganhadores de quadra que a média. A chance de acertar é a mesma; a vantagem possível é dividir o prêmio com menos gente. Na sena, os dados ainda não bastam para confirmar esse efeito.",
+      "popularidade_relativa": 0.47
+    },
+    {
+      "id": "menos-dividido-2",
+      "titulo": "Menos dividido 2",
+      "estrategia": "popularidade",
+      "dezenas": [
+        15,
+        20,
+        40,
+        41,
+        52,
+        58
+      ],
+      "justificativa": "Nenhuma dezena em comum com o anterior. Combinação que, no conjunto, os apostadores tendem a marcar pouco. Nos 279 concursos de teste, os resultados previstos como menos populares tiveram 31% menos ganhadores de quadra que a média. A chance de acertar é a mesma; a vantagem possível é dividir o prêmio com menos gente. Na sena, os dados ainda não bastam para confirmar esse efeito.",
+      "popularidade_relativa": 0.49
+    },
+    {
+      "id": "modelo-ia",
+      "titulo": "Escolha do modelo",
+      "estrategia": "aprendizado_de_maquina",
+      "dezenas": [
+        13,
+        16,
+        19,
+        26,
+        50,
+        58
+      ],
+      "justificativa": "As seis dezenas com maior nota do modelo que se saiu melhor na etapa de escolha (floresta aleatória). Em sorteios que ele não conhecia, acertou o mesmo que o acaso. Pequenas mudanças no treino trocam parte das dezenas.",
+      "popularidade_relativa": 0.96
+    },
+    {
+      "id": "mais-sorteadas",
+      "titulo": "Mais sorteadas",
+      "estrategia": "frequencia",
+      "dezenas": [
+        10,
+        14,
+        30,
+        37,
+        38,
+        46
+      ],
+      "justificativa": "As que mais saíram nos 880 concursos, com o número de vezes: 10 (110), 14 (101), 30 (101), 37 (102), 38 (107), 46 (102). O esperado era 88. O desempate entre as que têm 101 foi pela média que dá mais peso aos sorteios recentes. Diferenças desse tamanho aparecem por acaso.",
+      "popularidade_relativa": 0.84
+    },
+    {
+      "id": "mais-atrasadas",
+      "titulo": "Mais atrasadas",
+      "estrategia": "atraso",
+      "dezenas": [
+        15,
+        26,
+        45,
+        52,
+        55,
+        56
+      ],
+      "justificativa": "As que estão há mais concursos sem sair: 15 (39), 26 (52), 45 (28), 52 (28), 55 (24), 56 (41). Atraso não torna uma dezena mais provável.",
+      "popularidade_relativa": 0.66
+    },
+    {
+      "id": "equilibrado",
+      "titulo": "Equilibrado",
+      "estrategia": "equilibrio",
+      "dezenas": [
+        7,
+        19,
+        26,
+        35,
+        46,
+        58
+      ],
+      "justificativa": "Uma dezena de cada faixa de dez, três pares e três ímpares, soma 191 (a média é 183). Entre as combinações assim que foram sorteadas para comparação, é a de maior nota no modelo.",
+      "popularidade_relativa": 1.02
+    }
+  ]
+}

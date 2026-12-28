@@ -1,0 +1,23 @@
+{
+  "teste": false,
+  "gerado_em": "2026-12-28T18:52:52-03:00",
+  "fontes": [
+    {
+      "nome": "Loterias Caixa (API oficial)",
+      "url": "https://servicebus2.caixa.gov.br/portaldeloterias/api/megasena"
+    },
+    {
+      "nome": "Segunda fonte: dadosdamega (API comunitária)",
+      "url": "https://github.com/silviosolano/dadosdamega"
+    }
+  ],
+  "lacunas": [],
+  "observacoes": [
+    "880 concursos, do 2220 (31/12/2019) ao 3099 (15/12/2026), sem lacunas e sem correções de valores.",
+    "O concurso anterior ao 2220 foi em 21/12/2019. Os sorteios regulares pararam após o 3099; o próximo é o 3100, a Mega da Virada, em 01/01/2027.",
+    "A Mega da Virada de 2025 (concurso 2955) foi sorteada em 01/01/2026.",
+    "O concurso 3010 (24/05/2026) é o especial Mega-Sena 30 Anos e não conta como Virada.",
+    "Quando ninguém acerta a sena, o rateio aparece como 0.00, como a Caixa publica.",
+    "As bases completas têm a Caixa como origem comum; notícias da época foram conferidas só por amostra."
+  ]
+}
